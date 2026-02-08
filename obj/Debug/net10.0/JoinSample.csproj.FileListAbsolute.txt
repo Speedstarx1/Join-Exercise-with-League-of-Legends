@@ -1,0 +1,15 @@
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\obj\Debug\net10.0\JoinSample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\obj\Debug\net10.0\JoinSample.AssemblyInfoInputs.cache
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\obj\Debug\net10.0\JoinSample.AssemblyInfo.cs
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\obj\Debug\net10.0\JoinSample.csproj.CoreCompileInputs.cache
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\obj\Debug\net10.0\JoinSample.sourcelink.json
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\bin\Debug\net10.0\JoinSample.exe
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\bin\Debug\net10.0\JoinSample.deps.json
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\bin\Debug\net10.0\JoinSample.runtimeconfig.json
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\bin\Debug\net10.0\JoinSample.dll
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\bin\Debug\net10.0\JoinSample.pdb
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\obj\Debug\net10.0\JoinSample.dll
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\obj\Debug\net10.0\refint\JoinSample.dll
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\obj\Debug\net10.0\JoinSample.pdb
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\obj\Debug\net10.0\JoinSample.genruntimeconfig.cache
+C:\Users\olasa\Documents\Code\SBSC\JoinSample\obj\Debug\net10.0\ref\JoinSample.dll
